@@ -1,0 +1,312 @@
+﻿Nombre de Empleado;ID;Salario Mensual;Cargo;Fecha de Nacimiento;Sexo;Estado Civil;Fecha de Contratación;Fecha de Salida;AÑO;Motivo Salida;Estado del Integrante;Departamento;Fuente de Reclutamiento;Última evaluación de desempeño;Encuesta de Compromiso;Índice de Satisfacción;Funcionario Activo
+Isis;1304055947;$5.060;Técnico de Producción I;21-05-1982;F;Soltero;01-09-2020;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Por encima de lo Esperado ;5,00;5;Activo
+Emanuel;1109029366;$3.520;Técnico de Producción I;21-12-1975;M;Soltero;03-02-2020;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;5,00;3;Activo
+Vinícius;1501072124;$4.400;Técnico de Producción I;17-04-1972;M;Casado(a);06-07-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Por debajo de lo esperado;1,12;2;Activo
+Juan Guillermo;1302053339;$3.960;Técnico de Producción I;17-10-1994;M;Casado(a);04-11-2023;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Por debajo de lo esperado;1,56;4;Activo
+Luna;1204032927;$3.520;Técnico de Producción I;04-08-1985;F;Soltero;28-09-2022;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Por encima de lo Esperado ;3,39;4;Activo
+Rebeca;1404066622;$4.400;Técnico de Producción I;04-02-1979;F;Casado(a);04-12-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Por encima de lo Esperado ;4,76;4;Activo
+Maria-;1205033102;$3.300;Técnico de Producción I;23-08-1990;F;Casado(a);18-08-2021;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;4,81;4;Activo
+Catarina;1308060366;$3.520;Técnico de Producción I;08-01-1994;F;Casado(a);06-07-2022;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Por encima de lo Esperado ;5,00;3;Activo
+Luis Miguel;1407069280;$5.445;Técnico de Producción I;25-08-1985;M;Casado(a);07-06-2024;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Por encima de lo Esperado ;1,97;4;Activo
+Clara;1209048696;$4.840;Técnico de Producción I;11-02-1983;F;Casado(a);30-06-2021;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Por debajo de lo esperado;3,88;3;Activo
+Ana Beatriz;1006020020;$5.280;Técnico de Producción I;15-03-1986;F;Casado(a);01-09-2020;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;5,00;5;Activo
+Victoria;1408069882;$3.520;Técnico de Producción I;27-01-1996;F;Soltero;18-08-2021;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;3,99;3;Activo
+Kaique;1311062610;$4.620;Técnico de Producción I;31-01-1985;M;Casado(a);30-09-2019;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,38;3;Activo
+Olívia;1308060754;$5.060;Técnico de Producción I;10-07-1979;F;Casado(a);10-11-2021;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;1,04;3;Activo
+Juan Gabriel;1011022887;$3.740;Técnico de Producción I;27-01-1990;M;Soltero;06-08-2021;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Por encima de lo Esperado ;3,02;5;Activo
+Emilly;1410071137;$3.520;Técnico de Producción I;19-07-1973;F;Casado(a);19-02-2020;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Por debajo de lo esperado;4,11;2;Activo
+Maria Valentina;1409070255;$5.280;Técnico de Producción I;04-05-1972;F;Soltero;18-02-2021;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;4,21;5;Activo
+Levi;1599991009;$3.300;Técnico de Producción I;08-08-1982;M;Soltero;06-08-2021;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;1,51;5;Activo
+Larissa;1202031618;$3.685;Técnico de Producción I;09-07-1991;F;Soltero;03-02-2020;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;2,79;5;Activo
+Yuri;1309061015;$4.180;Técnico de Producción I;14-09-1990;M;Soltero;29-03-2023;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;4,50;3;Activo
+Enrico;1106026579;$3.300;Técnico de Producción I;19-05-1984;M;Casado(a);06-02-2020;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;5,00;3;Activo
+Mirella;1201531438;$4.400;Técnico de Producción I;08-11-1977;F;Soltero;11-05-2020;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;2,32;3;Activo
+Thiago;1304055987;$3.740;Técnico de Producción I;11-09-1991;M;Casado(a);07-09-2020;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;5;Activo
+Maria Flor;1401064327;$4.400;Técnico de Producción I;21-11-1982;F;Casado(a);30-05-2019;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;5,00;4;Activo
+Lívia;1203032357;$4.180;Técnico de Producción I;06-07-1989;F;Soltero;06-08-2021;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;2,79;5;Activo
+Ian;1001735072;$3.740;Técnico de Producción I;22-11-1986;M;Soltero;10-05-2015;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,66;3;Activo
+Ana Sophia;710007555;$3.740;Técnico de Producción I;11-05-1979;F;Soltero;31-05-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;4;Activo
+Pietra;1012023152;$4.840;Técnico de Producción I;14-05-1988;F;Soltero;16-02-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Por debajo de lo esperado;2,44;3;Activo
+Maria Victoria;1211051232;$3.300;Técnico de Producción I;16-08-1983;F;Soltero;28-09-2022;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;1,24;5;Activo
+Maya;1011022883;$4.620;Técnico de Producción I;26-09-1993;F;Casado(a);01-07-2016;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;4,84;5;Activo
+Laís;1403066194;$4.840;Técnico de Producción I;26-10-1975;F;Soltero;03-04-2019;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;5;Activo
+Ayla;1305057282;$4.290;Técnico de Producción I;30-11-1984;F;Soltero;04-12-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;2,73;4;Activo
+Ana Lívia;1001109612;$3.300;Técnico de Producción I;10-05-1983;F;Casado(a);06-02-2020;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;5,00;3;Activo
+Victor Hugo;1406068241;$4.620;Técnico de Producción I;08-02-1987;M;Casado(a);14-05-2020;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;1,83;3;Activo
+Gabrielly;1102024121;$3.300;Técnico de Producción I;06-07-1989;F;Soltero;04-01-2021;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;1,76;4;Activo
+Carolina;1302053362;$4.620;Técnico de Producción I;06-10-1993;F;Casado(a);28-09-2022;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;3,51;3;Activo
+Maria Laura;1407069061;$3.080;Técnico de Producción I;14-08-1973;F;Soltero;14-05-2020;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;2,77;5;Activo
+Henry;1101023679;$3.687;Técnico de Producción I;18-07-1988;M;Soltero;19-02-2020;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;1,41;4;Activo
+Luis Felipe;1311063114;$4.400;Técnico de Producción I;01-02-1988;M;Soltero;30-03-2022;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;4,43;3;Activo
+Maria Sophia;1403066069;$3.465;Técnico de Producción I;30-03-1982;F;Casado(a);30-04-2023;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;4,73;5;Activo
+Ryan;1007020403;$4.675;Técnico de Producción I;30-05-1979;M;Soltero;10-10-2022;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;1,86;5;Activo
+Arthur Miguel;1101023612;$4.620;Técnico de Producción I;24-08-1983;M;Casado(a);30-03-2022;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;2,05;3;Activo
+Fernanda;1105026041;$5.280;Técnico de Producción I;11-02-1988;F;Soltero;15-05-2019;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;1,66;4;Activo
+Analu;1412071713;$4.180;Técnico de Producción I;12-04-1969;F;Soltero;31-05-2022;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;5,00;5;Activo
+Nathan;1404066949;$3.520;Técnico de Producción I;11-11-1981;M;Casado(a);29-09-2021;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Por encima de lo Esperado ;2,86;2;Activo
+Pedro Lucas;1401064562;$3.520;Técnico de Producción I;18-06-1966;M;Soltero;31-05-2022;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;2,45;3;Activo
+Davi Miguel;1106026896;$4.840;Técnico de Producción I;13-03-1990;M;Casado(a);16-02-2022;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;1,39;3;Activo
+Raul;1301052124;$4.840;Técnico de Producción I;17-02-1988;M;Soltero;29-09-2021;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;5,00;4;Activo
+Louise;1412071844;$4.840;Técnico de Producción I;26-12-1963;F;Soltero;18-08-2021;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;2,39;3;Activo
+Heloise;1012023295;$4.840;Técnico de Producción I;30-05-1993;F;Soltero;09-03-2019;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,58;5;Activo
+Pedro Miguel;706006285;$4.620;Técnico de Producción I;14-11-1987;M;Soltero;04-12-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;1,13;4;Activo
+Ana Victoria;803009012;$5.060;Técnico de Producción I;05-10-1991;F;Soltero;19-02-2020;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;1,85;4;Activo
+Ana Cecília;1408069539;$3.740;Técnico de Producción I;17-06-1997;F;Soltero;10-11-2021;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;1,94;5;Activo
+Luis Enrique;1002022900;$4.180;Técnico de Producción I;31-03-1989;M;Soltero;13-08-2020;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;4,17;4;Activo
+Luan;1304055683;$3.080;Técnico de Producción I;10-10-1982;M;Soltero;16-02-2022;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;2,79;3;Activo
+Ana Liz;1209049259;$3.740;Técnico de Producción I;06-07-1991;F;Soltero;31-05-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;2,55;4;Activo
+Liz;1307059944;$3.740;Técnico de Producción I;22-09-1978;F;Casado(a);25-04-2018;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;2,72;3;Activo
+Samuel;1501071909;$5.390;Técnico de Producción I;01-02-1970;F;Soltero;10-11-2021;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;3,73;3;Activo
+Rodrigo;1104025414;$3.960;Técnico de Producción I;17-04-1985;M;Soltero;06-08-2021;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;2,61;4;Activo
+Ana Sophia S.;1503072857;$4.620;Técnico de Producción I;21-03-1971;F;Soltero;29-09-2021;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;2,05;5;Activo
+Pietra S.;909015167;$5.280;Técnico de Producción I;29-06-1992;F;Casado(a);30-06-2021;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,93;3;Activo
+Ayla S.;1111030244;$3.080;Técnico de Producción I;24-08-1987;F;Soltero;30-09-2019;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;1,05;4;Activo
+Breno;1409070522;$4.400;Técnico de Producción I;05-10-1988;M;Soltero;06-05-2019;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Por encima de lo Esperado ;2,51;5;Activo
+Ana Lívia S.;1208048062;$3.520;Técnico de Producción I;31-01-1956;F;Soltero;28-09-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;4;Activo
+Eduarda S.;1311063172;$4.345;Técnico de Producción I;02-10-1992;F;Soltero;07-06-2024;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;4,12;5;Activo
+Mariah S.;1501072192;$4.180;Técnico de Producción I;09-01-1995;F;Casado(a);29-03-2023;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;3,73;3;Activo
+Stella S.;1405067064;$5.280;Técnico de Producción I;22-03-1982;F;Casado(a);27-11-2019;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;4,20;4;Activo
+Arthur Enrique;1301052462;$4.180;Técnico de Producción I;17-01-1981;M;Soltero;29-09-2021;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;3,07;4;Activo
+Gabrielly S.;1109029256;$4.400;Técnico de Producción I;21-09-1981;F;Soltero;29-03-2023;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;4;Activo
+Luis Otávio;1103024335;$4.840;Técnico de Producción I;22-11-1984;M;Soltero;16-02-2022;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Por debajo de lo esperado;4,25;3;Activo
+Lucas Gabriel;1201531310;$4.180;Técnico de Producción I;09-07-1987;M;Casado(a);30-04-2023;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;4,36;5;Activo
+Sophie S.;1106026474;$4.400;Técnico de Producción I;03-06-1990;F;Soltero;06-05-2023;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,21;3;Activo
+José;1111030129;$4.840;Técnico de Producción I;22-08-1988;M;Soltero;06-08-2021;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,80;5;Activo
+Sofia A;1405067642;$4.840;Técnico de Producción I;30-11-1978;F;Casado(a);27-11-2019;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Por encima de lo Esperado ;4,36;5;Activo
+Francisco;1411071212;$3.520;Técnico de Producción I;28-09-1974;M;Soltero;06-11-2019;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Por encima de lo Esperado ;1,83;4;Activo
+Maria Fernanda;1403066020;$3.300;Técnico de Producción I;04-03-1972;F;Soltero;04-01-2021;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Por encima de lo Esperado ;1,12;4;Activo
+Aurora;1410070998;$4.400;Técnico de Producción I;05-06-1973;F;Soltero;07-04-2024;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Por debajo de lo esperado;1,12;4;Activo
+Ana Laura;1212051409;$4.840;Técnico de Producción I;01-11-1975;F;Soltero;06-06-2017;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;4,46;3;Activo
+Ana;1101023353;$4.400;Técnico de Producción I;20-10-1980;F;Casado(a);15-02-2023;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;3;Activo
+Erick;1302053044;$4.620;Técnico de Producción I;03-08-1982;M;Casado(a);04-12-2022;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;5,00;5;Activo
+Mirella S.;1408069635;$4.400;Técnico de Producción I;29-10-1974;F;Soltero;10-11-2021;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;2,83;5;Activo
+Allana S.;1312063675;$5.280;Técnico de Producción I;09-09-1979;F;Casado(a);18-08-2021;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;1,71;5;Activo
+Andrés;1110029777;$3.740;Técnico de Producción I;02-06-1984;M;Soltero;06-08-2021;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;1,09;4;Activo
+Pietra Conte;807010161;$3.344;Técnico de Producción I;01-10-1980;F;Soltero;29-09-2021;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;5;Activo
+Isabella;1403065721;$5.400;Analista Comercial I;13-05-1968;F;Soltero;17-08-2022;;;N/A - Empleado;Activo;Ventas;Sitio web de la Empresa;Dentro de lo Esperado;5,00;5;Activo
+Manuela;1408069481;$5.400;Analista Comercial I;12-05-1992;F;Soltero;19-02-2020;;;N/A - Empleado;Activo;Ventas;Sitio web de la Empresa;Por debajo de lo esperado;2,30;1;Activo
+Bernardo;1306059197;$4.250;Analista Comercial I;13-09-1993;M;Casado(a);17-08-2022;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;3,60;5;Activo
+Heitor;1204032843;$4.250;Analista Comercial I;23-02-1974;M;Soltero;02-07-2019;;;N/A - Empleado;Activo;Ventas;Feria de Contratación;Dentro de lo Esperado;3,65;5;Activo
+Davi;1411071481;$5.400;Analista Comercial I;09-12-1959;M;Casado(a);04-12-2022;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;3,98;3;Activo
+Théo;1412071660;$5.400;Analista Comercial I;26-12-1993;M;Soltero;30-04-2020;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;4,53;3;Activo
+Pedro;1306057978;$5.500;Analista Comercial I;10-02-1980;M;Soltero;28-09-2022;;;N/A - Empleado;Activo;Ventas;Sitio web de la Empresa;Por debajo de lo esperado;1,93;3;Activo
+Gabriel;812016761;$5.400;Analista Comercial I;18-05-1987;M;Soltero;30-04-2023;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;5,00;5;Activo
+Heloísa;1411071295;$5.350;Analista Comercial I;04-12-1994;F;Casado(a);26-09-2018;;;N/A - Empleado;Activo;Ventas;Feria de Contratación;Dentro de lo Esperado;2,00;4;Activo
+Luisa;1312063714;$7.500;Analista Comercial II;21-05-1996;F;Casado(a);06-05-2019;;;N/A - Empleado;Activo;Ventas;Feria de Contratación;Dentro de lo Esperado;2,81;3;Activo
+Enzo;1111030503;$7.500;Analista Comercial II;06-11-1994;M;Soltero;03-05-2020;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;1,77;4;Activo
+Matheus;1504073313;$7.500;Analista Comercial II;05-07-1980;M;Casado(a);28-09-2022;;;N/A - Empleado;Activo;Ventas;Referencia de empleado;Dentro de lo Esperado;3,31;5;Activo
+Maria Luisa;1409070567;$8.600;Analista Comercial II;10-08-1993;F;Soltero;30-09-2019;;;N/A - Empleado;Activo;Ventas;Feria de Contratación;Por encima de lo Esperado ;4,77;5;Activo
+Lucas;1411071302;$8.600;Analista Comercial II;26-08-1968;M;Soltero;08-06-2019;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;1,64;3;Activo
+Lorena;1203032099;$8.600;Analista Comercial II;21-09-1994;F;Soltero;15-02-2023;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;1,72;5;Activo
+Benjamin;1203038888;$8.600;Analista Comercial II;04-09-1979;M;Casado(a);04-12-2022;;;N/A - Empleado;Activo;Ventas;Sitio web de la Empresa;Por debajo de lo esperado;1,81;2;Activo
+Nicolas;1104025008;$8.000;Analista Comercial II;25-11-1984;M;Soltero;18-08-2021;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;2,19;5;Activo
+Guillermo;1209048771;$8.600;Analista Comercial II;05-11-1975;M;Soltero;14-05-2020;;;N/A - Empleado;Activo;Ventas;Referencia de empleado;Dentro de lo Esperado;2,94;5;Activo
+Rafael;1209049326;$8.000;Analista Comercial II;05-01-1989;M;Casado(a);07-06-2024;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;2,91;4;Activo
+Lívia;1111030684;$8.000;Analista Comercial II;30-03-1994;F;Soltero;06-08-2021;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;5,00;5;Activo
+Giovanna;1501072180;$10.000;Analista Comercial III;04-11-1995;F;Soltero;29-09-2021;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;4,28;3;Activo
+Maria Eduarda;1102024106;$10.500;Analista Comercial III;28-08-1993;F;Casado(a);01-09-2020;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;4,20;5;Activo
+Joaquim;1502072711;$11.200;Analista Comercial III;13-01-1973;M;Soltero;31-08-2014;;;N/A - Empleado;Activo;Ventas;Sitio web de la Empresa;Por encima de lo Esperado ;4,10;3;Activo
+Beatriz;1401064637;$10.250;Analista Comercial III;04-07-1970;F;Soltero;28-09-2022;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;3,69;3;Activo
+Ana Clara;1006020066;$13.200;Director de Producción;17-03-1988;F;Soltero;30-04-2017;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Por encima de lo Esperado ;3,02;5;Activo
+Melissa;1009021646;$13.200;Director Comercial;16-03-1971;F;Casado(a);04-05-2022;;;N/A - Empleado;Activo;Ventas;Sitio web de la Empresa;Dentro de lo Esperado;1,22;4;Activo
+Antonella;1001495124;$17.600;Director Administrativo;20-09-1959;F;Casado(a);06-02-2020;;;N/A - Empleado;Activo;Administrativo;Sitio web de Empleo;Dentro de lo Esperado;4,83;3;Activo
+Juan;1501072311;$11.990;Gerente de Producción;09-10-1973;M;Soltero;07-01-2019;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;3,93;3;Activo
+Antonio;1110029990;$12.100;Gerente de Producción;06-09-1988;M;Soltero;27-01-2024;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Por encima de lo Esperado ;5,00;3;Activo
+Rafaela;1409070147;$11.220;Gerente de Producción;27-11-1978;F;Soltero;17-09-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;4,52;4;Activo
+Vicente;1307060077;$11.880;Gerente de Producción;06-11-1986;M;Soltero;05-02-2023;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;4,63;3;Activo
+Maria Cecília;1103024679;$12.100;Gerente de Producción;25-10-1986;F;Casado(a);29-09-2021;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Por encima de lo Esperado ;3,66;3;Activo
+Bento;1107027351;$11.660;Gerente de Producción;07-10-1986;M;Soltero;16-08-2020;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;4,37;3;Activo
+Marina;1102024149;$11.440;Gerente de Producción;28-09-1980;F;Casado(a);09-02-2020;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;4,83;5;Activo
+Caio;1000974650;$11.660;Gerente de Producción;15-12-1980;M;Soltero;19-07-2018;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Por debajo de lo esperado;4,13;2;Activo
+Lucas Gabriel;1405067298;$12.100;Gerente de Producción;27-03-1983;F;Casado(a);31-07-2017;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;3,73;4;Activo
+Joana P.;1011022820;$5.500;Técnico de Producción II;01-02-1985;F;Soltero;03-05-2020;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;4,51;4;Activo
+Maria- da M.;1306057810;$5.500;Técnico de Producción II;08-08-1974;F;Soltero;06-07-2022;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Por encima de lo Esperado ;1,51;3;Activo
+Gabriela da M.;1103024843;$5.720;Técnico de Producción II;01-10-1984;F;Casado(a);03-02-2020;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Dentro de lo Esperado;2,61;3;Activo
+Ana Laura M.;1001549006;$5.335;Técnico de Producción II;24-05-1991;F;Casado(a);04-12-2022;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;2,04;3;Activo
+Marcelo R;1404066711;$5.940;Técnico de Producción II;16-08-1997;M;Casado(a);10-07-2019;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;2,67;3;Activo
+Ana Beatriz da M.;1205033180;$4.840;Técnico de Producción II;19-04-1990;F;Soltero;28-09-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,40;4;Activo
+Olívia da M.;1108028428;$5.940;Técnico de Producción II;21-09-1983;F;Casado(a);06-07-2022;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;1,49;5;Activo
+Maria Fernanda da M.;1106026433;$5.500;Técnico de Producción II;02-11-1989;F;Soltero;06-06-2024;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;2,92;5;Activo
+Emilly da M.;1001504432;$5.742;Técnico de Producción II;27-03-1987;F;Soltero;18-08-2021;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Por encima de lo Esperado ;1,64;4;Activo
+Maria Valentina da M.;1104025435;$5.806;Técnico de Producción II;22-11-1990;F;Soltero;10-10-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;4,53;5;Activo
+Samuel;1001970770;$4.840;Técnico de Producción II;28-10-1968;M;Soltero;28-09-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Por encima de lo Esperado ;2,41;3;Activo
+Maria Helena da M.;1303054329;$5.940;Técnico de Producción II;16-04-1971;F;Casado(a);21-07-2024;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Por encima de lo Esperado ;2,70;3;Activo
+Pedro Miguel G.;1307059937;$5.280;Técnico de Producción II;07-10-1993;M;Soltero;10-11-2021;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;3;Activo
+Luis Enrique G.;1405067565;$4.840;Técnico de Producción II;17-03-1984;M;Casado(a);06-08-2021;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;4,00;3;Activo
+Luan B.;1408069503;$5.720;Técnico de Producción II;11-03-1981;M;Soltero;01-09-2020;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;2,50;4;Activo
+Erick C.;1106026462;$6.380;Técnico de Producción II;25-04-1991;M;Casado(a);29-08-2018;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;2,08;3;Activo
+Martin da Silva;1301052449;$5.720;Técnico de Producción II;18-08-1982;M;Casado(a);03-04-2019;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;3,25;5;Activo
+Maria Flor da M.;1008020942;$4.950;Técnico de Producción II;10-06-1991;F;Soltero;06-05-2019;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Por encima de lo Esperado ;4,60;4;Activo
+Alana M.;1406067957;$5.720;Técnico de Producción II;19-05-1992;F;Soltero;29-03-2023;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;5;Activo
+Bruno M.;1011022818;$4.840;Técnico de Producción II;01-10-1981;M;Soltero;17-08-2022;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;3,11;5;Activo
+Rodrigo Z.;1201531274;$5.500;Técnico de Producción II;12-09-1984;M;Soltero;10-07-2019;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,96;4;Activo
+Mariana P.;1108028351;$5.940;Técnico de Producción II;10-08-1988;F;Soltero;29-09-2021;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;2,57;5;Activo
+Maria da Cruz;1001103149;$5.500;Técnico de Producción II;23-04-1975;F;Soltero;12-05-2021;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Por encima de lo Esperado ;2,55;3;Activo
+Breno M.;1012023010;$5.335;Técnico de Producción II;04-11-1990;M;Soltero;06-07-2022;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;4,07;4;Activo
+Jeniffer S.;1403066125;$5.940;Técnico de Producción II;20-09-1995;F;Soltero;03-04-2019;;;N/A - Empleado;Activo;Producción;Sitio web de la Empresa;Por debajo de lo esperado;1,16;3;Activo
+Jazz;1105025661;$5.280;Técnico de Producción II;24-08-1994;F;Soltero;06-07-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Por debajo de lo esperado;4,59;1;Activo
+Kauê M.;1301052436;$6.380;Técnico de Producción II;11-01-1979;M;Soltero;12-05-2021;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;4,29;5;Activo
+Enzo Miguel M.;1101023457;$4.840;Técnico de Producción II;26-07-1988;M;Soltero;28-09-2022;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;3,19;3;Activo
+Eliana C.;1402065085;$5.280;Técnico de Producción II;25-09-1992;F;Soltero;16-02-2022;;;N/A - Empleado;Activo;Producción;Sitio web de Empleo;Dentro de lo Esperado;4,00;4;Activo
+Marta J.;1103024924;$6.160;Técnico de Producción II;04-07-1997;F;Soltero;05-05-2023;;;N/A - Empleado;Activo;Producción;Feria de Contratación;Dentro de lo Esperado;2,63;3;Activo
+Leticia M.;1110029623;$5.060;Técnico de Producción II;24-08-1981;F;Casado(a);05-08-2024;;;N/A - Empleado;Activo;Producción;Referencia de empleado;Dentro de lo Esperado;5,00;3;Activo
+Alice R.;1402065303;$11.880;Gerente Comercial;18-04-1995;F;Soltero;04-05-2022;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Dentro de lo Esperado;4,62;4;Activo
+Samuel;1499902910;$12.320;Gerente Comercial;15-08-1989;M;Soltero;17-05-2022;;;N/A - Empleado;Activo;Ventas;Sitio web de Empleo;Por debajo de lo esperado;1,62;3;Activo
+Tomás M.;1102024115;$12.100;Gerente Administrativo;05-10-1989;M;Casado(a);01-05-2024;;;N/A - Empleado;Activo;Administrativo;Sitio web de Empleo;Dentro de lo Esperado;1,95;4;Activo
+Alice;1103024456;$6.270;Contador I;22-11-1992;F;Casado(a);27-10-2016;;;N/A - Empleado;Activo;Administrativo;Feria de Contratación;Dentro de lo Esperado;2,04;2;Activo
+Miguel;1106026572;$5.060;Contador I;25-04-1989;M;Soltero;31-05-2022;;;N/A - Empleado;Activo;Administrativo;Sitio web de Empleo;Dentro de lo Esperado;5,00;4;Activo
+Arthur;1302053333;$6.380;Contador I;08-01-1991;M;Soltero;28-09-2022;;;N/A - Empleado;Activo;Administrativo;Sitio web de Empleo;Dentro de lo Esperado;3,90;5;Activo
+Helena;1307059817;$3.643;Assistente Administrativo;18-05-1993;F;Soltero;04-01-2023;;;N/A - Empleado;Activo;Administrativo;Sitio web de Empleo;Dentro de lo Esperado;5,00;3;Activo
+Maria Clara;1009919940;$7.500;Analista de BI I;04-12-1985;F;Casado(a);09-02-2024;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;2,02;4;Activo
+Samuel;1009919980;$8.000;Analista de BI I;07-04-1988;M;Soltero;14-02-2024;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;3,01;5;Activo
+Enzo Gabriel;1009919990;$7.500;Analista de BI I;22-10-1992;M;Casado(a);20-04-2024;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;1,82;3;Activo
+Juan Miguel;1009920000;$7.500;Analista de BI I;29-06-1994;M;Casado(a);20-04-2024;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;2,06;5;Activo
+Enrique;1009919920;$11.150;Gerente de BI;01-09-1977;M;Casado(a);09-06-2024;;;N/A - Empleado;Activo;TI;Feria de Contratación;Dentro de lo Esperado;4,50;5;Activo
+Cecília;1112030816;$14.300;Director de TI;28-08-1984;F;Soltero;03-10-2018;;;N/A - Empleado;Activo;TI;Referencia de empleado;Por encima de lo Esperado ;1,12;5;Activo
+Eloá;1009919950;$12.100;Analista de Datos III;20-11-1977;F;Soltero;31-12-2023;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;4,94;3;Activo
+Isadora;1105025718;$7.480;Analista de Soporte de TI;19-02-1989;F;Soltero;29-03-2023;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;4,48;5;Activo
+Fernando;1003018246;$8.800;Analista de Soporte de TI;10-07-1991;F;Casado(a);30-04-2023;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;3,75;3;Activo
+Murilo;1406068403;$7.810;Analista de Datos II;06-04-1993;M;Soltero;10-10-2022;;;N/A - Empleado;Activo;TI;Feria de Contratación;Por encima de lo Esperado ;4,28;4;Activo
+Emanuelly;1108027853;$9.405;Analista de Datos III;15-09-1989;F;Casado(a);10-10-2022;;;N/A - Empleado;Activo;TI;Referencia de empleado;Por encima de lo Esperado ;3,71;5;Activo
+Ana Júlia;1407068885;$8.701;Analista de Datos II;09-11-1986;F;Casado(a);15-02-2023;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;3,69;5;Activo
+Pietro;1203032255;$9.284;Analista de Datos III;25-08-1991;M;Casado(a);29-03-2023;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;3,04;3;Activo
+Felipe;808010278;$6.644;Analista de Datos I;01-08-1975;M;Casado(a);30-04-2023;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;3,32;3;Activo
+Ana Luisa;1110029732;$6.908;Analista de Datos I;23-02-1984;F;Soltero;29-03-2023;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;5,00;3;Activo
+Juan Pedro;1192991000;$14.300;Gerente de TI;06-05-1985;M;Soltero;14-04-2019;;;N/A - Empleado;Activo;TI;Feria de Contratación;Por encima de lo Esperado ;3,76;5;Activo
+Isaac;1106026933;$13.640;Gerente  de TI;03-05-1978;M;Soltero;20-01-2021;;;N/A - Empleado;Activo;TI;Feria de Contratación;Dentro de lo Esperado;2,96;5;Activo
+Daniel;1011022863;$13.860;Gerente  de TI;09-05-1991;M;Casado(a);14-02-2020;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Por debajo de lo esperado;2,39;3;Activo
+Anthony;1101023754;$14.080;Gerente  de TI;06-09-1975;M;Soltero;30-04-2022;;;N/A - Empleado;Activo;TI;Feria de Contratación;Por encima de lo Esperado ;1,99;5;Activo
+Leonardo;1301052902;$6.378;Analista de Soporte de TI;08-05-1990;M;Soltero;09-05-2020;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;2,55;3;Activo
+Yasmin;1501072093;$6.908;Analista de Soporte de TI;06-06-1973;F;Soltero;04-01-2018;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;1,21;4;Activo
+Maria Alice;602000312;$5.720;Analista de Soporte de TI;09-05-1993;F;Soltero;20-01-2019;;;N/A - Empleado;Activo;TI;Feria de Contratación;Por encima de lo Esperado ;4,64;4;Activo
+Isabelly;1203032263;$6.048;Analista de Soporte de TI;02-12-1978;F;Casado(a);05-10-2019;;;N/A - Empleado;Activo;TI;Feria de Contratación;Dentro de lo Esperado;4,30;3;Activo
+Davi Lucca;1212052023;$9.900;Analista de Soporte de TI;30-06-1993;M;Soltero;30-04-2023;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;1,84;5;Activo
+Bryan;1102024173;$9.240;Analista de Soporte de TI;23-11-1994;M;Casado(a);29-03-2023;;;N/A - Empleado;Activo;TI;Feria de Contratación;Dentro de lo Esperado;2,21;5;Activo
+Laura Isabel;1101023540;$8.140;Analista de Soporte de TI;17-07-1993;F;Casado(a);30-04-2023;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;4,11;4;Activo
+Francisco;1988299991;$8.580;Analista de Soporte de TI;15-04-1986;F;Soltero;30-04-2023;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;4,61;4;Activo
+Eduardo;1012023013;$9.460;Ingeniero de Software;16-06-1992;M;Soltero;29-03-2023;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Por debajo de lo esperado;1,20;3;Activo
+Sarah;1001956578;$5.940;Ingeniero de Software;02-04-1984;F;Casado(a);15-02-2023;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;3,81;3;Activo
+Elisa;906014183;$10.340;Ingeniero de Software;13-04-1986;F;Casado(a);29-09-2022;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;3,31;3;Activo
+Victor;1411071506;$10.802;Ingeniero de Software;30-03-1974;M;Casado(a);29-03-2023;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;5,00;4;Activo
+Cristiane;1009919930;$10.000;Analista de BI II;12-06-1992;F;Soltero;09-02-2024;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;2,09;5;Activo
+Luis Otávio M.;1009919960;$10.500;Analista de BI II;24-04-1975;M;Soltero;01-02-2024;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;5,00;3;Activo
+Carlos Eduardo M.;1009919970;$10.500;Analista de BI II;06-08-1986;M;Soltero;14-02-2024;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;3,42;4;Activo
+Cristiani;1107027358;$10.472;Ingeniero de Software;22-05-1984;F;Soltero;10-10-2022;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;3,04;3;Activo
+Cristina C.;1101023577;$12.320;Ingeniero de Software;02-05-1992;F;Soltero;10-11-2021;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;4,96;4;Activo
+Celia B.;1203032498;$12.566;Ingeniero de Software;05-05-1984;F;Soltero;01-09-2020;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;3,79;5;Activo
+Keity C.;1303054625;$12.212;Ingeniero de Software;09-07-1992;F;Soltero;10-11-2021;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;1,53;5;Activo
+Natasha P.;1012023185;$10.835;Ingeniero de Software;23-07-1991;F;Casado(a);11-05-2020;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;1,74;3;Activo
+José M.;1201531324;$10.560;Ingeniero de Software;03-06-1988;M;Soltero;06-07-2022;;;N/A - Empleado;Activo;TI;Sitio web de la Empresa;Por encima de lo Esperado ;2,61;5;Activo
+Marcelo H.;1001644719;$5.940;Gerente de Ing. Software;21-11-1971;M;Soltero;14-08-2019;;;N/A - Empleado;Activo;TI;Sitio web de Empleo;Dentro de lo Esperado;3,84;3;Activo
+Rovena Souza;1201531308;$7.689;Contador II;14-04-1984;F;Casado(a);30-04-2017;;;N/A - Empleado;Activo;Administrativo;Feria de Contratación;Dentro de lo Esperado;5,00;3;Activo
+Ingrid G.;1307060188;$7.689;Contador II;02-04-1992;F;Casado(a);15-02-2023;;;N/A - Empleado;Activo;Administrativo;Feria de Contratación;Dentro de lo Esperado;5,00;4;Activo
+Ernilda J.;1010022337;$13.486;Gerente de TI;05-06-1991;F;Soltero;30-06-2024;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;5,00;5;Activo
+Leticia Barbosa;1411071312;$11.902;Ingeniero de Software II;16-01-1957;F;Casado(a);10-10-2022;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;1,55;5;Activo
+Bernardo S.;1108028108;$12.364;Ingeniero de Software II;22-04-1991;M;Casado(a);10-10-2022;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;4,46;5;Activo
+Marcos de F.;904013591;$11.836;Ingeniero de Software II;31-08-1988;M;Casado(a);30-06-2024;;;N/A - Empleado;Activo;TI;Feria de Contratación;Dentro de lo Esperado;3,27;4;Activo
+Mario Andradde;1308060959;$11.660;Ingeniero de Software II;08-09-1970;M;Soltero;10-10-2022;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;5,00;3;Activo
+Jessica Almeida;1301052347;$12.144;Ingeniero de Software II;04-02-1983;F;Soltero;29-03-2023;;;N/A - Empleado;Activo;TI;Referencia de empleado;Dentro de lo Esperado;1,06;4;Activo
+Sofia;1211050782;$4.730;Assistente Administrativo;15-09-1990;F;Casado(a);15-08-2022;14-04-2023;2023;Desempeño;Despedido;Administrativo;Sitio web de Empleo;Por debajo de lo esperado;3,24;3;Inactivo
+Samuel;711007713;$4.510;Assistente Administrativo;12-06-1992;F;Casado(a);25-09-2019;24-09-2021;2021;Cambio de Carrera;Solicitud de terminación;Administrativo;Feria de Contratación;Dentro de lo Esperado;3,80;4;Inactivo
+Andrés;1102024056;$9.460;Analista de Soporte de TI;03-04-1991;F;Soltero;06-07-2022;08-12-2023;2023;Desempeño;Despedido;TI;Sitio web de Empleo;Por debajo de lo esperado;1,87;4;Inactivo
+Maria Júlia;905013738;$10.670;Analista de Soporte de TI;21-10-1976;F;Soltero;15-02-2023;14-03-2023;2023;Abandono;Despedido;TI;Sitio web de Empleo;Dentro de lo Esperado;1,87;4;Inactivo
+Gustavo;1410071156;$8.822;Analista de Soporte de TI;07-07-1991;M;Casado(a);15-02-2022;21-02-2023;2023;Abandono;Despedido;TI;Referencia de empleado;Dentro de lo Esperado;4,33;3;Inactivo
+Pedro Enrique;1102023965;$9.020;Analista de Datos III;08-05-1989;M;Casado(a);11-01-2022;04-01-2024;2024;Desempeño;Despedido;TI;Sitio web de Empleo;Por debajo de lo esperado;1,62;4;Inactivo
+Lucca;1111030148;$9.900;Analista de Datos III;15-12-1992;M;Soltero;30-04-2023;30-10-2023;2023;Desempeño;Despedido;TI;Sitio web de Empleo;Por debajo de lo esperado;2,19;3;Inactivo
+Benício;1001175250;$4.620;Auxiliar de Soporte de TI;31-03-1969;M;Soltero;01-09-2020;10-04-2023;2023;Desempeño;Despedido;TI;Sitio web de Empleo;Por debajo de lo esperado;2,51;4;Inactivo
+Juan Lucas;1104025466;$6.160;Ingeniero de Software;04-05-1993;M;Casado(a);30-04-2023;04-12-2023;2023;Infeliz;Solicitud de terminación;TI;Sitio web de Empleo;Dentro de lo Esperado;5,00;3;Inactivo
+Cecilia da Silva;1401064670;$10.670;Ingeniero de Software;13-05-1992;F;Casado(a);04-02-2019;05-05-2021;2021;Exceso de Faltas;Despedido;TI;Sitio web de Empleo;Por debajo de lo esperado;2,55;2;Inactivo
+Andrés M.;1112030979;$11.495;Ingeniero de Software;19-02-1984;M;Soltero;10-07-2019;08-07-2023;2023;Cambio de Carrera;Solicitud de terminación;TI;Feria de Contratación;Por encima de lo Esperado ;1,10;5;Inactivo
+Gustavo R.;1102024057;$9.992;Ingeniero de Software;12-06-1988;M;Soltero;18-02-2021;14-04-2022;2022;Infeliz;Solicitud de terminación;TI;Feria de Contratación;Dentro de lo Esperado;1,11;3;Inactivo
+Juan Francisco;1307060199;$13.640;Gerente de TI;03-05-1980;M;Casado(a);29-03-2023;16-06-2024;2024;Cambio de Carrera;Solicitud de terminación;TI;Referencia de empleado;Dentro de lo Esperado;4,96;3;Inactivo
+Flavio Augusto;1412071562;$12.804;Gerente de TI;29-07-1969;M;Soltero;16-02-2022;18-02-2024;2024;Desempeño;Despedido;TI;Sitio web de Empleo;Por debajo de lo esperado;2,94;2;Inactivo
+Priscila J.;1111030266;$12.870;Analista de Datos III;26-05-1978;F;Soltero;30-04-2023;10-10-2023;2023;Cambio de Carrera;Solicitud de terminación;TI;Referencia de empleado;Dentro de lo Esperado;3,88;3;Inactivo
+Laura;1504073368;$10.000;Analista Comercial III;04-01-1969;F;Casado(a);14-08-2019;07-02-2022;2022;Cambio de Carrera;Solicitud de terminación;Ventas;Sitio web de la Empresa;Dentro de lo Esperado;3,14;5;Inactivo
+Júlia;1302053046;$10.000;Analista Comercial III;05-10-1976;F;Soltero;06-07-2022;08-05-2023;2023;Exceso de Faltas;Despedido;Ventas;Sitio web de Empleo;Dentro de lo Esperado;3,97;4;Inactivo
+Lorenzo;1001167253;$10.000;Analista Comercial III;01-09-1974;M;Soltero;02-07-2019;30-10-2022;2022;Propuesta de la competencia;Solicitud de terminación;Ventas;Sitio web de Empleo;Dentro de lo Esperado;4,50;5;Inactivo
+Rubia Cris;1109029264;$13.255;Gerente Comercial;10-11-1994;F;Soltero;10-07-2019;23-04-2022;2022;Infeliz;Solicitud de terminación;Ventas;Sitio web de la Empresa;Dentro de lo Esperado;1,90;3;Inactivo
+Lucas Gabriel M.;1206043417;$12.100;Gerente Administrativo;10-06-1989;M;Casado(a);20-02-2019;14-08-2023;2023;Cambio de Carrera;Solicitud de terminación;Administrativo;Feria de Contratación;Dentro de lo Esperado;4,15;4;Inactivo
+Claudia;1303054580;$11.110;Gerente de Producción;02-10-1975;M;Soltero;29-09-2021;07-07-2022;2022;Infeliz;Solicitud de terminación;Producción;Sitio web de la Empresa;Dentro de lo Esperado;3,39;3;Inactivo
+Caleb;1001944783;$10.670;Gerente de Producción;05-01-1977;M;Casado(a);30-09-2019;11-12-2023;2023;Exceso de Faltas;Despedido;Producción;Referencia de empleado;Dentro de lo Esperado;4,78;4;Inactivo
+Gael;1403065874;$9.240;Gerente de Producción;14-11-1981;M;Casado(a);20-02-2022;23-09-2023;2023;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Por debajo de lo esperado;2,34;2;Inactivo
+Liz;1402065355;$8.470;Gerente de Producción;04-09-1982;F;Casado(a);24-10-2018;18-05-2024;2024;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;4,16;5;Inactivo
+Maitê;1410071026;$7.370;Gerente de Producción;12-11-1960;F;Casado(a);25-09-2022;31-01-2023;2023;Cambio de Carrera;Solicitud de terminación;Producción;Feria de Contratación;Dentro de lo Esperado;1,18;3;Inactivo
+Alícia;1101023394;$4.620;Técnico de Producción I;25-08-1988;F;Soltero;26-06-2019;14-11-2023;2023;Propuesta de la competencia;Solicitud de terminación;Producción;Feria de Contratación;Dentro de lo Esperado;2,00;4;Inactivo
+Agatha;903013071;$5.280;Técnico de Producción I;09-08-1975;F;Casado(a);25-09-2022;31-08-2023;2023;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,49;4;Inactivo
+Davi Lucas;1201531032;$3.300;Técnico de Producción I;10-09-1977;M;Soltero;23-09-2022;25-09-2023;2023;Desempeño;Despedido;Producción;Sitio web de Empleo;Por debajo de lo esperado;3,08;4;Inactivo
+Noah;1204033044;$4.840;Técnico de Producción I;26-03-1988;M;Casado(a);04-01-2021;25-05-2024;2024;Infeliz;Solicitud de terminación;Producción;Referencia de empleado;Dentro de lo Esperado;3,18;3;Inactivo
+Letícia;1109029186;$4.840;Técnico de Producción I;19-07-1991;F;Soltero;15-05-2019;24-10-2023;2023;Infeliz;Solicitud de terminación;Producción;Sitio web de la Empresa;Dentro de lo Esperado;3,45;3;Inactivo
+Juan Gabriel;1206038000;$5.280;Técnico de Producción I;30-06-1979;M;Casado(a);30-09-2019;25-01-2024;2024;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;2,10;3;Inactivo
+Gabriela;1404066739;$4.400;Técnico de Producción I;04-09-1970;F;Soltero;06-05-2019;08-05-2022;2022;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de la Empresa;Dentro de lo Esperado;3,98;4;Inactivo
+Juan Victor;1101023839;$4.620;Técnico de Producción I;08-09-1970;M;Casado(a);15-05-2019;08-07-2023;2023;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;3;Inactivo
+Otávio;1305057440;$3.960;Técnico de Producción I;02-06-1993;M;Casado(a);06-05-2022;29-11-2023;2023;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;3;Inactivo
+Milena;1001268402;$4.840;Técnico de Producción I;04-04-1987;F;Soltero;08-02-2016;28-09-2023;2023;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de Empleo;Por debajo de lo esperado;4,29;2;Inactivo
+Maria Helena;1307060083;$3.740;Técnico de Producción I;30-11-1979;F;Casado(a);30-09-2021;30-11-2022;2022;Cambio de Carrera;Solicitud de terminación;Producción;Feria de Contratación;Dentro de lo Esperado;1,79;4;Inactivo
+Bianca;1406068293;$4.400;Técnico de Producción I;23-08-1995;F;Casado(a);03-02-2020;14-06-2021;2021;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,35;4;Inactivo
+Clarice;1405067138;$4.620;Técnico de Producción I;25-03-1978;F;Soltero;12-05-2021;28-06-2023;2023;Infeliz;Solicitud de terminación;Producción;Feria de Contratación;Por encima de lo Esperado ;1,97;3;Inactivo
+Eduarda;1107027392;$3.960;Técnico de Producción I;04-06-1994;F;Soltero;16-08-2021;24-02-2022;2022;Abandono;Despedido;Producción;Sitio web de la Empresa;Por debajo de lo esperado;1,04;3;Inactivo
+Mariah;1308060622;$4.840;Técnico de Producción I;14-05-1975;F;Soltero;10-07-2022;14-11-2022;2022;Desempeño;Despedido;Producción;Sitio web de la Empresa;Por debajo de lo esperado;4,24;4;Inactivo
+Stella;1107027450;$4.620;Técnico de Producción I;16-04-1991;F;Casado(a);30-09-2019;03-01-2024;2024;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;4,00;3;Inactivo
+Sophie;1109029531;$3.960;Técnico de Producción I;04-01-1984;F;Casado(a);01-07-2019;30-11-2022;2022;Propuesta de la competencia;Solicitud de terminación;Producción;Sitio web de la Empresa;Dentro de lo Esperado;3,89;4;Inactivo
+Thomas;1211050793;$4.400;Técnico de Producción I;21-07-1987;M;Soltero;15-05-2019;14-01-2024;2024;Infeliz;Solicitud de terminación;Producción;Feria de Contratación;Dentro de lo Esperado;5,00;3;Inactivo
+Maite;1101023619;$3.300;Técnico de Producción I;06-02-1985;F;Soltero;13-08-2020;08-01-2023;2023;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de la Empresa;Por debajo de lo esperado;1,27;3;Inactivo
+Malu;1103024859;$3.080;Técnico de Producción I;19-05-1988;F;Soltero;20-02-2019;31-10-2022;2022;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;3;Inactivo
+Davi Luis;1107027575;$3.300;Técnico de Producción I;17-10-1986;M;Soltero;20-02-2022;07-04-2022;2022;Exceso de Faltas;Despedido;Producción;Sitio web de la Empresa;Dentro de lo Esperado;5,00;4;Inactivo
+Amanda;1409070245;$3.080;Técnico de Producción I;29-05-1973;F;Soltero;03-02-2020;10-11-2023;2023;Propuesta de la competencia;Solicitud de terminación;Producción;Feria de Contratación;Dentro de lo Esperado;4,18;4;Inactivo
+Maria Isis;1011022814;$4.620;Técnico de Producción I;05-03-1991;F;Casado(a);25-09-2019;02-08-2024;2024;Mal comportamiento;Despedido;Producción;Sitio web de la Empresa;Por encima de lo Esperado ;2,79;5;Inactivo
+Juan Gabriel;1403065625;$3.520;Técnico de Producción I;30-06-1990;F;Casado(a);30-09-2019;17-05-2024;2024;Exceso de Faltas;Despedido;Producción;Sitio web de la Empresa;Por debajo de lo esperado;3,60;3;Inactivo
+Isabel;1103024504;$4.400;Técnico de Producción I;28-07-1988;F;Soltero;30-09-2022;13-05-2023;2023;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de la Empresa;Dentro de lo Esperado;2,81;5;Inactivo
+Bruna;1308060671;$3.520;Técnico de Producción I;09-02-1974;F;Soltero;01-09-2020;26-06-2023;2023;Propuesta de la competencia;Solicitud de terminación;Producción;Feria de Contratación;Dentro de lo Esperado;1,44;4;Inactivo
+Martin;1312063507;$4.840;Técnico de Producción I;20-02-1979;M;Casado(a);03-02-2022;18-09-2023;2023;Infeliz;Solicitud de terminación;Producción;Feria de Contratación;Dentro de lo Esperado;1,98;3;Inactivo
+Bruno;1001450968;$3.300;Técnico de Producción I;06-12-1984;M;Soltero;06-11-2022;22-09-2023;2023;Desempeño;Despedido;Producción;Sitio web de la Empresa;Por debajo de lo esperado;1,42;3;Inactivo
+Maria Flor S.;1406067865;$3.740;Técnico de Producción I;07-05-1996;F;Casado(a);03-04-2019;05-06-2021;2021;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;3;Inactivo
+Clarice S.;1408069409;$4.180;Técnico de Producción I;16-01-1984;F;Soltero;25-09-2019;18-08-2021;2021;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;4,88;3;Inactivo
+Maria Victoria S.;1206044851;$4.070;Técnico de Producción I;29-09-1985;F;Soltero;30-03-2022;04-01-2024;2024;Desempeño;Despedido;Producción;Sitio web de la Empresa;Por debajo de lo esperado;3,09;2;Inactivo
+Maya S.;1102024274;$4.180;Técnico de Producción I;14-10-1989;F;Soltero;15-05-2021;05-04-2022;2022;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de la Empresa;Dentro de lo Esperado;3,17;4;Inactivo
+Laís S.;1011022926;$3.520;Técnico de Producción I;21-09-1975;F;Soltero;24-09-2020;17-06-2021;2021;Infeliz;Solicitud de terminación;Producción;Sitio web de la Empresa;Dentro de lo Esperado;1,50;5;Inactivo
+Luis Gustavo;1405067492;$3.960;Técnico de Producción I;16-03-1992;M;Soltero;03-04-2022;12-08-2023;2023;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;5;Inactivo
+Arthur Gabriel;1203032235;$4.180;Técnico de Producción I;30-01-1992;M;Soltero;13-08-2020;02-05-2024;2024;Infeliz;Solicitud de terminación;Producción;Feria de Contratación;Por encima de lo Esperado ;3,84;3;Inactivo
+Kevin;1212051962;$3.960;Técnico de Producción I;14-07-1982;M;Soltero;24-09-2020;03-06-2021;2021;Propuesta de la competencia;Solicitud de terminación;Producción;Sitio web de la Empresa;Dentro de lo Esperado;5,00;5;Inactivo
+Enzo Miguel;1104025243;$3.740;Técnico de Producción I;08-02-1988;M;Soltero;03-02-2020;26-09-2022;2022;Exceso de Faltas;Despedido;Producción;Sitio web de la Empresa;Por debajo de lo esperado;5,00;4;Inactivo
+Fernando;1105025721;$3.740;Técnico de Producción I;17-08-1964;M;Casado(a);10-07-2019;29-04-2024;2024;Infeliz;Solicitud de terminación;Producción;Feria de Contratación;Por encima de lo Esperado ;1,65;3;Inactivo
+Ana S.;1206042315;$3.355;Técnico de Producción I;25-03-1986;F;Casado(a);06-05-2022;25-09-2022;2022;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,18;4;Inactivo
+Carlos Eduardo;1208048229;$4.620;Técnico de Producción I;30-12-1989;M;Soltero;25-09-2022;03-07-2023;2023;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,80;5;Inactivo
+Tomás;1308060535;$4.620;Técnico de Producción I;20-12-1979;M;Soltero;01-05-2020;29-07-2021;2021;Cambio de Carrera;Solicitud de terminación;Producción;Referencia de empleado;Dentro de lo Esperado;1,53;5;Inactivo
+Isis;1001417624;$3.520;Técnico de Producción I;08-08-1994;F;Soltero;06-11-2021;08-06-2022;2022;Cambio de Carrera;Solicitud de terminación;Producción;Referencia de empleado;Dentro de lo Esperado;5,00;4;Inactivo
+Yago;1306058816;$5.170;Técnico de Producción I;30-10-1982;M;Casado(a);15-05-2019;05-08-2023;2023;Infeliz;Solicitud de terminación;Producción;Sitio web de la Empresa;Dentro de lo Esperado;5,00;3;Inactivo
+Maria da Silva;1502072511;$4.400;Técnico de Producción I;12-04-1960;F;Casado(a);10-07-2019;16-05-2022;2022;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,13;3;Inactivo
+Danilo;1008020960;$3.300;Técnico de Producción I;07-09-1979;M;Casado(a);03-02-2020;24-06-2023;2023;Infeliz;Solicitud de terminación;Producción;Sitio web de la Empresa;Por debajo de lo esperado;3,97;3;Inactivo
+Paula de Andrade;1110029602;$4.345;Técnico de Producción I;17-08-1957;F;Soltero;01-09-2020;14-12-2023;2023;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;4,64;2;Inactivo
+Marta F.;710007401;$4.840;Técnico de Producción I;11-08-1978;F;Casado(a);25-09-2019;05-04-2023;2023;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,60;2;Inactivo
+Marcela J.;1001138521;$4.180;Técnico de Producción I;13-02-1978;F;Soltero;10-07-2019;13-11-2023;2023;Cambio de Carrera;Solicitud de terminación;Producción;Feria de Contratación;Por encima de lo Esperado ;5,00;4;Inactivo
+Noah;1204033041;$3.960;Técnico de Producción I;04-02-1994;M;Soltero;25-09-2019;03-04-2022;2022;Propuesta de la competencia;Solicitud de terminación;Producción;Feria de Contratación;Dentro de lo Esperado;2,61;3;Inactivo
+Julian;1307060058;$5.280;Técnico de Producción I;16-03-1993;M;Soltero;30-09-2019;27-11-2023;2023;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de la Empresa;Por debajo de lo esperado;3,54;5;Inactivo
+Marina G.;1405067501;$3.300;Técnico de Producción I;02-03-1980;F;Casado(a);26-04-2017;04-01-2021;2021;Propuesta de la competencia;Solicitud de terminación;Producción;Feria de Contratación;Dentro de lo Esperado;2,52;5;Inactivo
+Miguel Enrique;1307060212;$5.060;Técnico de Producción I;22-05-1992;M;Soltero;01-10-2020;14-05-2022;2022;Desempeño;Despedido;Producción;Sitio web de la Empresa;Por debajo de lo esperado;5,00;5;Inactivo
+Oliver;1109029103;$6.380;Técnico de Producción II;09-01-1986;M;Soltero;15-05-2019;23-06-2021;2021;Desempeño;Despedido;Producción;Sitio web de la Empresa;Por debajo de lo esperado;4,76;5;Inactivo
+Alícia M.;1306058509;$5.060;Técnico de Producción II;21-09-1981;F;Soltero;20-02-2019;04-01-2021;2021;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,72;3;Inactivo
+Luna da M.;1304055986;$5.060;Técnico de Producción II;11-10-1991;F;Casado(a);06-05-2022;18-08-2022;2022;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;4;Inactivo
+Rebeca M.;1202031821;$6.160;Técnico de Producción II;17-07-1994;F;Casado(a);06-05-2022;14-09-2022;2022;Infeliz;Solicitud de terminación;Producción;Sitio web de la Empresa;Por debajo de lo esperado;1,03;3;Inactivo
+Agatha M.;1107027551;$4.840;Técnico de Producción II;14-03-1990;F;Soltero;30-09-2019;06-02-2023;2023;Infeliz;Solicitud de terminación;Producción;Referencia de empleado;Dentro de lo Esperado;1,30;3;Inactivo
+Letícia M.;1012023226;$5.500;Técnico de Producción II;30-08-1986;F;Casado(a);15-05-2019;30-06-2021;2021;Infeliz;Solicitud de terminación;Producción;Referencia de empleado;Dentro de lo Esperado;1,16;3;Inactivo
+Francisco;1411071324;$6.380;Técnico de Producción II;09-12-1969;M;Casado(a);25-04-2021;29-05-2022;2022;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de la Empresa;Por debajo de lo esperado;4,35;3;Inactivo
+Benito;1205033439;$5.500;Técnico de Producción II;28-06-1990;M;Soltero;14-08-2019;08-04-2022;2022;Infeliz;Solicitud de terminación;Producción;Sitio web de la Empresa;Por debajo de lo esperado;2,50;4;Inactivo
+Andrés Gustavo;1405067188;$6.380;Técnico de Producción II;10-07-1963;M;Soltero;30-06-2021;20-02-2024;2024;Infeliz;Solicitud de terminación;Producción;Feria de Contratación;Por encima de lo Esperado ;1,67;3;Inactivo
+Lorenzo R;1209048697;$5.720;Técnico de Producción II;24-11-1983;M;Casado(a);29-08-2021;25-09-2022;2022;Cambio de Carrera;Solicitud de terminación;Producción;Feria de Contratación;Dentro de lo Esperado;1,30;4;Inactivo
+Catarina M.;1010022030;$4.840;Técnico de Producción II;23-07-1984;F;Soltero;30-06-2021;30-03-2022;2022;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;4,52;3;Inactivo
+Clara da M.;1402065340;$5.720;Técnico de Producción II;08-05-1986;F;Soltero;25-01-2022;21-10-2022;2022;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;2,19;4;Inactivo
+Victoria M.;1008021030;$5.720;Técnico de Producción II;15-01-1972;F;Soltero;30-09-2019;03-04-2022;2022;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;1,38;5;Inactivo
+Milena M.;1406068345;$6.325;Técnico de Producción II;23-05-1958;F;Casado(a);15-05-2019;06-08-2023;2023;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,93;3;Inactivo
+Bianca M.;1104025179;$6.380;Técnico de Producción II;24-02-1956;F;Soltero;03-04-2019;10-04-2023;2023;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;4,62;3;Inactivo
+Larissa M.;1011022932;$5.280;Técnico de Producción II;26-08-1977;F;Soltero;30-09-2019;18-02-2021;2021;Desempeño;Despedido;Producción;Sitio web de la Empresa;Por debajo de lo esperado;5,00;3;Inactivo
+Mirella M.;1012023204;$5.280;Técnico de Producción II;09-08-1988;F;Casado(a);03-04-2022;31-08-2023;2023;Cambio de Carrera;Solicitud de terminación;Producción;Referencia de empleado;Dentro de lo Esperado;3,66;3;Inactivo
+Gabriela Z.;1411071406;$6.380;Técnico de Producción II;16-08-1991;F;Casado(a);16-05-2020;01-04-2023;2023;Infeliz;Solicitud de terminación;Producción;Feria de Contratación;Por encima de lo Esperado ;1,79;4;Inactivo
+Marina Z.;1005019209;$6.380;Técnico de Producción II;18-09-1993;F;Casado(a);06-05-2022;23-09-2023;2023;Desempeño;Despedido;Producción;Sitio web de la Empresa;Por debajo de lo esperado;3,02;3;Inactivo
+Luis Gustavo Pereira;1104025486;$6.160;Técnico de Producción II;04-09-1989;M;Casado(a);03-02-2020;14-04-2021;2021;Infeliz;Solicitud de terminación;Producción;Referencia de empleado;Dentro de lo Esperado;1,84;3;Inactivo
+Arthur Gabriel J.;1499902991;$4.840;Técnico de Producción II;06-03-1977;M;Casado(a);06-05-2022;01-08-2023;2023;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;2,48;5;Inactivo
+Linda Costa;1207046956;$6.160;Técnico de Producción II;14-02-1989;F;Casado(a);14-08-2022;03-07-2023;2023;Cambio de Carrera;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;3,03;5;Inactivo
+Jessica B.;1305056276;$5.280;Técnico de Producción II;25-12-1981;F;Soltero;06-08-2021;14-09-2021;2021;Infeliz;Solicitud de terminación;Producción;Feria de Contratación;Dentro de lo Esperado;4,65;4;Inactivo
+Eliana;1012023103;$5.060;Técnico de Producción II;23-11-1992;F;Soltero;25-10-2017;03-08-2023;2023;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;4,68;2;Inactivo
+Leticia da Silva;1001856521;$5.500;Técnico de Producción II;01-11-1957;F;Casado(a);14-05-2020;18-08-2021;2021;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;5,00;2;Inactivo
+Fernando M.;1011022777;$5.060;Técnico de Producción II;14-09-1980;M;Soltero;24-06-2018;29-08-2021;2021;Infeliz;Solicitud de terminación;Producción;Sitio web de Empleo;Dentro de lo Esperado;1,37;3;Inactivo
+;;;;;;;;08-12-1900;;;;;;;;;
